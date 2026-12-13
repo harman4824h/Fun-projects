@@ -39,10 +39,3 @@ cd groq-word-counter
 python3 -m unittest -v
 python3 main.py "Hello world"
 ```
-
-## Provider check
-
-The NVIDIA model endpoint was reachable. The updated Groq key also completed a
-text-generation request. Copilot CLI's larger agent prompt still hit a
-context-size error with the Groq model, so that integration needs more
-troubleshooting.
